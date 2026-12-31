@@ -8,6 +8,7 @@ Download the Windows and Mac versions from [Releases](https://github.com/nanana0
 
 - Windows 10・11（64 ビット） / Windows 10 or 11 (64-bit)
 - macOS 13 以降・Apple シリコン / macOS 13 or later, Apple silicon
+- iPhone・iPad：[App Store](https://apps.apple.com/app/id6851765683)
 - Android：準備中 / Coming soon
 
 - 公式サイト：https://nanana03.github.io/pochidrop/
