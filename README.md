@@ -3,11 +3,12 @@
 同じ Wi-Fi にある、自分の機器どうしでファイルを送るアプリです。
 PochiDrop sends files between your own devices on the same Wi-Fi.
 
-**まだ公開していません。ここにダウンロードできる物はありません。**
-**Not released yet. There is nothing to download here.**
+Windows 版と Mac 版は、ここの [Releases](https://github.com/nanana03/pochidrop-release/releases/latest) からダウンロードできます。無料です。
+Download the Windows and Mac versions from [Releases](https://github.com/nanana03/pochidrop-release/releases/latest). They are free.
 
-公開したら、Windows 版と Mac 版をここの Releases に置きます。
-When it is released, the Windows and Mac versions will be on the Releases page of this repository.
+- Windows 10・11（64 ビット） / Windows 10 or 11 (64-bit)
+- macOS 13 以降・Apple シリコン / macOS 13 or later, Apple silicon
+- Android：準備中 / Coming soon
 
 - 公式サイト：https://nanana03.github.io/pochidrop/
 - Website: https://nanana03.github.io/pochidrop/en/
